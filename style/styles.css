@@ -32,7 +32,7 @@ body {
  
 }
 
-/* Menu */
+
 .menu {
   display: flex;
   list-style: none;
@@ -45,7 +45,7 @@ body {
   font-size: 14px;
 }
 
-/* Button */
+
 .btn {
   padding: 8px 18px;
   border-radius: 20px;
@@ -82,7 +82,7 @@ body {
 }
 
 
-.badge-new{
+/* .badge-new{
   position: absolute;
   top: 8px;
   right: 8px;
@@ -94,8 +94,35 @@ body {
   background: #2dffb3;
   color: #000;
   border-radius: 12px;
+} */
+ .badge-new{
+  position: absolute;
+  top: 8px;
+  right: 8px;
+
+  padding: 4px 10px;
+  font-size: 10px;
+  font-weight: bold;
+
+  background: #2dffb3;
+  color: #000;
+  border-radius: 12px;
+
+  animation: scaleUp 1.5s infinite;
 }
 
+/* simple animation */
+@keyframes scaleUp{
+  0%{
+    transform: scale(1);
+  }
+  50%{
+    transform: scale(1.1);
+  }
+  100%{
+    transform: scale(1);
+  }
+}
 
 .hero-visual .circle{
   width: 100%;
@@ -295,7 +322,7 @@ body {
 .card-3{
   background: #2a124b;
   border-radius: 24px;
-  overflow: hidden; /* iframe rounded করার জন্য */
+  overflow: hidden; 
   box-shadow: 0 18px 50px rgba(0,0,0,0.45);
   border: 1px solid rgba(255,255,255,0.06);
 }
@@ -382,14 +409,14 @@ body {
   color: #ff4bd8;
 }
 
-/* icons row */
+
 .icons{
   display: flex;
   gap: 24px;
   margin-bottom: 15px;
 }
 
-/* icon + text */
+
 .icon-item{
   display: flex;
   align-items: center;
@@ -404,5 +431,186 @@ body {
 .footer p{
   font-size: 12px;
   color: #ccc;
+}
+ 
+@media screen and (max-width: 576px){
+
+  
+  .navbar{
+    padding: 14px 16px;
+   }
+  .menu{ 
+    display: none;
+     }         
+  .navbar .btn{ 
+    display: none; 
+     }   
+
+  
+  .hero{
+    height: auto;
+    padding: 70px 16px 50px;
+    }
+  .hero-visual{
+    width: 170px;
+    height: 170px;
+    margin-bottom: 22px;
+    }
+  .hero-visual .mic{ 
+    width: 70px;
+    }
+  .hero h1{
+     font-size: 34px;
+     }
+  .hero p{ 
+    font-size: 12.5px;
+   }
+  .hero-buttons{
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  
+  .about{
+    height: auto;
+    padding: 40px 16px;
+   }
+  .about-box{
+    padding: 30px 16px 35px;
+    width: 100%;
+  }
+  .about-box h1{ 
+    font-size: 26px; 
+   }
+  .divider{ 
+    margin-bottom: 30px; 
+    }
+
+ 
+  .stats{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+  .stats h2{ font-size: 22px; }
+
+ 
+  .choose-section{
+    height: auto;
+    padding: 50px 16px;
+  }
+  .box-container{
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 18px;
+  }
+  .box-1,.box-2,.box-3,.box-4,.box-5{
+    grid-column: auto;
+    grid-row: auto;
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+ 
+  .card-section{
+    height: auto;
+    padding: 60px 16px;
+  }
+  .card-container{
+    grid-template-columns: 1fr;
+    padding: 20px 0;
+  }
+  .card-container iframe{ height: 200px; }
+
+  
+  .headline{
+    margin: 60px 0 20px;
+  }
+  .main-intro{
+    flex-direction: column;
+    height: auto;
+    gap: 16px;
+    padding: 18px;
+  }
+  .img-div img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+  }
+  .intro{
+    text-align: center;
+  }
+
+ 
+  .footer{
+    height: auto;
+    padding: 60px 16px;
+  }
+  .footer h2{ font-size: 34px; }
+  .icons{
+    flex-wrap: wrap;
+    gap: 14px 20px;
+  }
+}
+
+
+
+@media screen and (min-width: 576px) and (max-width: 992px){
+
+  .navbar{ 
+    padding: 16px 24px;
+    }
+  .menu{ 
+    gap: 18px; 
+      }
+  .navbar .btn{ 
+    padding: 8px 14px; 
+   }
+
+  .hero{ 
+    height: auto; 
+    padding: 90px 24px 70px;
+   }
+
+  .about{ 
+    height: auto; 
+    padding: 60px 24px;
+    }
+  .about-box{ 
+    padding: 40px 40px 55px;
+    }
+
+  .stats{
+     grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+     }
+
+  .choose-section{
+     height: auto; 
+     padding: 70px 24px;
+     }
+  .box-container{
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+ 
+  .box-1,.box-2,.box-3,.box-4,.box-5{
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .card-section{ 
+    height: auto; 
+    padding: 80px 24px; }
+  .card-container{ 
+    grid-template-columns: 1fr; 
+    padding: 20px 0; 
+    }
+
+  .main-intro{ 
+    height: auto;
+  }
 }
 
