@@ -1,3 +1,76 @@
-body{
-    background-color: aqua;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b0616;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  border: 2px solid #2e5cff;
+  background: linear-gradient(90deg, #12051f, #1b0733);
+}
+
+/* Logo */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo span {
+  background: linear-gradient(90deg, #a000ff, #ff3c9e);
+ 
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #dcdcdc;
+  font-size: 14px;
+}
+
+/* Button */
+.btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, #ff3c9e, #a000ff);
+}
+.hero{
+    height:760px;
+    background-image:url(../assets/hero-bg.png);
+
+}
+.About{
+    height: 646px;
+    background: rgba(26, 11, 46, 1);
+    
+
+}
+.about-section{
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}
+.choose-section{
+    height: 1121px;
+    background: rgba(26, 11, 46, 1);
+    
 }
